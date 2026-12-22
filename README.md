@@ -13,4 +13,6 @@ understand their goals and help them get the most from what we build together.
   out of Word Teams, so you can launch your own idea for $0 a month.
   The first template is coming in early 2027.
 
+I write about what I learn in the [build notes](https://freetierstack.dev/blog/).
+
 The code for both is private while I extract the template.
